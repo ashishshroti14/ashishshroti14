@@ -1,38 +1,17 @@
+👋 Hi, I’m Ashish Kumar Shroti, a Senior Software Engineer specializing in AI, Deep Learning, and full-stack GenAI applications.
 
-# Hello, folks! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+🔬 I have hands-on experience in:
+- Fine-tuning and deploying small language models (LLMs)
+- Building agentic AI and Retrieval-Augmented Generation (RAG) systems
+- End-to-end GenAI app development with React, FastAPI, and cloud platforms (Azure, AWS, GCP)
+- Computer vision (YOLO-based object detection in satellite imagery)
+- Physics-Informed Neural Networks
 
-My name is Ashish Kumar Shroti. Formerly, an Intern at Honeywell and a former manager at Web and Mobile Operations Team, <a href="https://ecell.iitm.ac.in/">E-Cell, IIT Madras<a/>. 
-  
-  Worked on projects involving basic AI/ML algorithms.
-  
-  Worked on projects involving ReactJS, NodeJS and MongoDB.
-  
-  You can find me on [![Twitter][1.2]][1],  or on [![LinkedIn][3.2]][3].
+🛠️ Tech Stack: Python, FastAPI, React, Docker, SQL/NoSQL, Azure/AWS/GCP
 
+🌱 Always learning and exploring new AI architectures, backend systems, and automation tools.
 
+📫 Let’s connect or collaborate on interesting AI projects!
 
-
-
-
-<!-- links to social media icons -->
-
-<!-- icons with padding -->
-
-[1.1]: http://i.imgur.com/tXSoThF.png (twitter icon with padding)
-[2.1]: http://i.imgur.com/0o48UoR.png (github icon with padding)
-
-<!-- icons without padding -->
-
-[1.2]: http://i.imgur.com/wWzX9uB.png (twitter icon without padding)
-[2.2]: http://i.imgur.com/9I6NRUm.png (github icon without padding)
-[3.2]: https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/linkedin-3-16.png (LinkedIn icon without padding)
-
-
-<!-- links to your social media accounts -->
-
-[1]: https://twitter.com/ashishshroti_14
-[2]: https://github.com/ashishshroti14
-[3]: https://www.linkedin.com/in/ashish-kumar-shroti/
-
-
-
+- Twitter(X): [https://x.com/ashishshroti_14](https://x.com/ashishshroti_14)
+- LinkedIn: [https://www.linkedin.com/in/ashish-kumar-shroti/](https://www.linkedin.com/in/ashish-kumar-shroti/)
