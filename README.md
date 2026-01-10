@@ -15,3 +15,4 @@
 
 - Twitter(X): [https://x.com/ashishshroti_14](https://x.com/ashishshroti_14)
 - LinkedIn: [https://www.linkedin.com/in/ashish-kumar-shroti/](https://www.linkedin.com/in/ashish-kumar-shroti/)
+- HuggingFace: [https://huggingface.co/ashishshroti14](https://huggingface.co/ashishshroti14)
